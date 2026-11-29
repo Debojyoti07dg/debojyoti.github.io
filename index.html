@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Debojyoti Ghosh — AI Researcher</title>
+<title>Dr. Debojyoti Ghosh — Institute Postdoctoral Fellow, IIM Mumbai</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 /* ── RESET ── */
@@ -14,41 +14,43 @@ html{scroll-behavior:smooth;}
 /* ══════════════════════════════════════
    PER-PAGE COLOUR THEMES (light bg)
 ══════════════════════════════════════ */
-body[data-page="home"]{
-  --bg:#f4f2ff;--bg2:#ebe8ff;--surf:#fff;--brd:#d4cff5;
-  --acc:#4f46e5;--acc2:#7c72f0;--acl:#eef0ff;
-  --txt:#18152e;--mut:#5c5880;--fnt:#a09cb8;
-  --hfr:#ddd6fe;--hto:#f4f2ff;--tag:#ede9ff;--tagt:#4f46e5;
+/* ══ PER-PAGE COLOUR THEMES (professional deep tones, shared gold accent) ══ */
+body{--gold:#b8892f;--gold2:#d6a84e;}
+body[data-page="home"]{          /* navy */
+  --bg:#f7f6f2;--bg2:#ece9e1;--surf:#fff;--brd:#dfdbd0;
+  --acc:#0f2e5a;--acc2:#b8892f;--acl:#e9eef6;
+  --txt:#13203a;--mut:#4a5468;--fnt:#8b8676;
+  --hfr:#dbe4f0;--hto:#f7f6f2;--tag:#e9eef6;--tagt:#0f2e5a;
 }
-body[data-page="about"]{
-  --bg:#f0f8fd;--bg2:#e2f2fa;--surf:#fff;--brd:#b8d8ec;
-  --acc:#0284c7;--acc2:#0ea5e9;--acl:#e0f2fe;
-  --txt:#0a1a28;--mut:#3a5c70;--fnt:#88b0c4;
-  --hfr:#bae6fd;--hto:#f0f8fd;--tag:#e0f2fe;--tagt:#0284c7;
+body[data-page="about"]{         /* steel blue */
+  --bg:#f4f7fa;--bg2:#e4ebf2;--surf:#fff;--brd:#cfdbe6;
+  --acc:#1f4e79;--acc2:#b8892f;--acl:#e3ecf5;
+  --txt:#112234;--mut:#43566b;--fnt:#8798aa;
+  --hfr:#d3e1ee;--hto:#f4f7fa;--tag:#e3ecf5;--tagt:#1f4e79;
 }
-body[data-page="research"]{
-  --bg:#fffbf0;--bg2:#fef4d0;--surf:#fff;--brd:#eed880;
-  --acc:#b45309;--acc2:#d97706;--acl:#fef3c7;
-  --txt:#1c1208;--mut:#6b5228;--fnt:#c4a870;
-  --hfr:#fde68a;--hto:#fffbf0;--tag:#fef3c7;--tagt:#b45309;
+body[data-page="research"]{      /* deep teal */
+  --bg:#f3f8f8;--bg2:#e1eded;--surf:#fff;--brd:#c7dbdb;
+  --acc:#0e5257;--acc2:#b8892f;--acl:#dfeeee;
+  --txt:#0c2426;--mut:#3d5759;--fnt:#7f9c9d;
+  --hfr:#cde4e3;--hto:#f3f8f8;--tag:#dfeeee;--tagt:#0e5257;
 }
-body[data-page="skills"]{
-  --bg:#f0faf4;--bg2:#ddf2e6;--surf:#fff;--brd:#a8d8bc;
-  --acc:#059669;--acc2:#10b981;--acl:#d1fae5;
-  --txt:#081e12;--mut:#2e5c40;--fnt:#7ab898;
-  --hfr:#a7f3d0;--hto:#f0faf4;--tag:#d1fae5;--tagt:#059669;
+body[data-page="skills"]{        /* slate green */
+  --bg:#f4f7f5;--bg2:#e3ebe6;--surf:#fff;--brd:#cad9cf;
+  --acc:#2c5a49;--acc2:#b8892f;--acl:#e1ece6;
+  --txt:#12241c;--mut:#435a50;--fnt:#86998f;
+  --hfr:#d3e4da;--hto:#f4f7f5;--tag:#e1ece6;--tagt:#2c5a49;
 }
-body[data-page="achievements"]{
-  --bg:#fdf3f8;--bg2:#f8e2ee;--surf:#fff;--brd:#e0b0cc;
-  --acc:#be185d;--acc2:#db2777;--acl:#fce7f3;
-  --txt:#1c0812;--mut:#6a2040;--fnt:#c080a0;
-  --hfr:#fbcfe8;--hto:#fdf3f8;--tag:#fce7f3;--tagt:#be185d;
+body[data-page="achievements"]{  /* deep wine */
+  --bg:#f9f5f5;--bg2:#efe4e5;--surf:#fff;--brd:#e0cdd0;
+  --acc:#6b2236;--acc2:#b8892f;--acl:#f3e5e8;
+  --txt:#260e15;--mut:#5c4248;--fnt:#a2878c;
+  --hfr:#ecd8dc;--hto:#f9f5f5;--tag:#f3e5e8;--tagt:#6b2236;
 }
-body[data-page="contact"]{
-  --bg:#f7f3ff;--bg2:#ece6ff;--surf:#fff;--brd:#c8b8f0;
-  --acc:#7c3aed;--acc2:#8b5cf6;--acl:#ede9ff;
-  --txt:#100820;--mut:#402870;--fnt:#9880c8;
-  --hfr:#ddd6fe;--hto:#f7f3ff;--tag:#ede9ff;--tagt:#7c3aed;
+body[data-page="contact"]{       /* charcoal indigo */
+  --bg:#f5f6f9;--bg2:#e6e8f0;--surf:#fff;--brd:#d2d6e3;
+  --acc:#2d3561;--acc2:#b8892f;--acl:#e6e8f3;
+  --txt:#141830;--mut:#474c66;--fnt:#8a8ea6;
+  --hfr:#dcdfee;--hto:#f5f6f9;--tag:#e6e8f3;--tagt:#2d3561;
 }
 
 body{
@@ -116,12 +118,12 @@ nav{
 }
 .card:hover{border-color:var(--acc2);box-shadow:0 4px 24px rgba(0,0,0,0.07);}
 .info-pair{
-  display:flex;justify-content:space-between;padding:0.6rem 0;
+  display:grid;grid-template-columns:110px 1fr;align-items:center;gap:1rem;padding:0.7rem 0;
   border-bottom:1px solid var(--brd);font-size:0.87rem;transition:border-color 0.4s;
 }
 .info-pair:last-child{border-bottom:none;}
 .ikey{font-size:0.69rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--fnt);transition:color 0.4s;}
-.ival{color:var(--mut);transition:color 0.4s;}
+.ival{color:var(--mut);transition:color 0.4s;text-align:right;line-height:1.5;}
 
 
 .hero-links{
@@ -161,7 +163,7 @@ nav{
 .home-root{
   position:relative;
   min-height:calc(100vh - 62px);
-  background:linear-gradient(135deg,#f0edff 0%,#e8f4ff 35%,#edfff6 65%,#fffde8 100%);
+  background:linear-gradient(135deg,#e6edf6 0%,#f8f6f1 50%,#f5ebd6 100%);
   overflow:hidden;
   display:flex;align-items:center;
 }
@@ -206,16 +208,16 @@ nav{
 }
 .photo-halo{
   position:absolute;width:360px;height:450px;border-radius:20px;
-  background:radial-gradient(ellipse,rgba(79,70,229,0.16) 0%,rgba(2,132,199,0.09) 50%,transparent 80%);
+  background:radial-gradient(ellipse,rgba(15,46,90,0.14) 0%,rgba(184,137,47,0.10) 50%,transparent 80%);
   top:10px;left:50%;transform:translateX(-50%);
   animation:fS 7s ease-in-out infinite;z-index:0;
 }
 .photo-box{
   width:320px;height:420px;border-radius:18px;overflow:hidden;
   border:3px solid rgba(255,255,255,0.95);
-  box-shadow:0 0 0 1px rgba(79,70,229,0.18),0 24px 70px rgba(79,70,229,0.18),0 8px 24px rgba(0,0,0,0.12);
+  box-shadow:0 0 0 1px rgba(15,46,90,0.15),0 24px 70px rgba(15,46,90,0.18),0 8px 24px rgba(0,0,0,0.12);
   position:relative;z-index:2;
-  background:linear-gradient(145deg,#eef0ff,#e0f2fe);
+  background:linear-gradient(145deg,#eaf0f7,#f5ebd6);
 }
 .photo-box img{
   width:100%;height:100%;object-fit:cover;object-position:top center;display:block;
@@ -223,16 +225,16 @@ nav{
 .photo-fallback{
   width:100%;height:100%;display:flex;align-items:center;justify-content:center;
   font-family:'Cormorant Garamond',serif;font-size:5rem;font-weight:700;
-  background:linear-gradient(135deg,#4f46e5,#0284c7,#059669);
+  background:linear-gradient(135deg,#0f2e5a,#1d4e89,#b8892f);
   -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
 }
 .photo-badge{
   margin-top:1rem;position:relative;z-index:3;
   display:inline-flex;align-items:center;gap:0.45rem;
-  background:rgba(255,255,255,0.95);border:1px solid #c7d2fe;border-radius:2rem;
+  background:rgba(255,255,255,0.95);border:1px solid #e3d3ad;border-radius:2rem;
   padding:0.4rem 1.1rem;font-size:0.71rem;font-weight:700;
-  letter-spacing:0.07em;text-transform:uppercase;color:#4f46e5;
-  box-shadow:0 2px 14px rgba(79,70,229,0.14);
+  letter-spacing:0.07em;text-transform:uppercase;color:#0f2e5a;
+  box-shadow:0 2px 14px rgba(15,46,90,0.12);
 }
 .pulse{
   width:7px;height:7px;border-radius:50%;background:#22c55e;
@@ -249,10 +251,10 @@ nav{
 .pill:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(0,0,0,0.1);}
 .pn{display:block;font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-weight:700;line-height:1;}
 .pl{display:block;font-size:0.63rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;margin-top:0.2rem;opacity:0.7;}
-.pi{background:#eef0ff;border-color:#c7d2fe;color:#4f46e5;}
-.pb{background:#e0f2fe;border-color:#bae6fd;color:#0284c7;}
-.pp{background:#fce7f3;border-color:#fbcfe8;color:#be185d;}
-.pg{background:#d1fae5;border-color:#a7f3d0;color:#059669;}
+.pi{background:#0f2e5a;border-color:#0f2e5a;color:#fff;}
+.pb{background:#f6ecd8;border-color:#e6d2a6;color:#8a6420;}
+.pp{background:#f6ecd8;border-color:#e6d2a6;color:#8a6420;}
+.pg{background:#0f2e5a;border-color:#0f2e5a;color:#fff;}
 
 /* domain tags */
 .dtags{display:flex;flex-wrap:wrap;gap:0.42rem;justify-content:center;width:100%;}
@@ -260,11 +262,11 @@ nav{
   font-size:0.69rem;font-weight:600;padding:0.28rem 0.75rem;
   border-radius:2rem;border:1px solid;letter-spacing:0.03em;
 }
-.dt-ml{background:#eef0ff;border-color:#c7d2fe;color:#4f46e5;}
-.dt-cv{background:#e0f2fe;border-color:#bae6fd;color:#0284c7;}
-.dt-dl{background:#ede9ff;border-color:#ddd6fe;color:#7c3aed;}
-.dt-kg{background:#fef3c7;border-color:#fde68a;color:#b45309;}
-.dt-sc{background:#d1fae5;border-color:#a7f3d0;color:#059669;}
+.dt-ml{background:#eaf0f7;border-color:#c9d5e6;color:#0f2e5a;}
+.dt-cv{background:#f6ecd8;border-color:#e6d2a6;color:#8a6420;}
+.dt-dl{background:#eaf0f7;border-color:#c9d5e6;color:#0f2e5a;}
+.dt-kg{background:#f6ecd8;border-color:#e6d2a6;color:#8a6420;}
+.dt-sc{background:#eaf0f7;border-color:#c9d5e6;color:#0f2e5a;}
 
 /* ── RIGHT: text ── */
 .home-right{display:flex;flex-direction:column;}
@@ -273,10 +275,10 @@ nav{
   display:flex;align-items:center;gap:0.8rem;margin-bottom:1.2rem;
   animation:fromLeft 0.7s ease both;
 }
-.ebline{width:36px;height:2px;background:linear-gradient(90deg,#4f46e5,#0284c7);border-radius:2px;flex-shrink:0;}
+.ebline{width:36px;height:2px;background:linear-gradient(90deg,#0f2e5a,#b8892f);border-radius:2px;flex-shrink:0;}
 .ebtext{
   font-family:'JetBrains Mono',monospace;font-size:0.71rem;
-  letter-spacing:0.15em;text-transform:uppercase;color:#4f46e5;
+  letter-spacing:0.15em;text-transform:uppercase;color:#9a6f1f;
 }
 .hname{
   font-family:'Cormorant Garamond',serif;
@@ -285,11 +287,11 @@ nav{
 }
 .nfirst{
   display:block;font-size:clamp(2.6rem,5vw,4.2rem);font-weight:400;
-  color:#2d2460;letter-spacing:-0.02em;
+  color:#0f2e5a;letter-spacing:-0.02em;
 }
 .nlast{
   display:block;font-size:clamp(3.2rem,6.5vw,5.8rem);font-weight:700;font-style:italic;
-  background:linear-gradient(135deg,#4f46e5 0%,#0284c7 50%,#059669 100%);
+  background:linear-gradient(135deg,#0f2e5a 0%,#1d4e89 50%,#b8892f 100%);
   -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
   letter-spacing:-0.03em;
 }
@@ -301,7 +303,7 @@ nav{
   font-size:1.02rem;line-height:1.85;color:#4a4540;max-width:520px;
   margin-bottom:1.8rem;animation:fromLeft 0.7s 0.3s ease both;
 }
-.hbio em{font-style:italic;color:#4f46e5;font-weight:500;}
+.hbio em{font-style:italic;color:#9a6f1f;font-weight:600;}
 
 /* specialty cards */
 .specs{display:flex;flex-direction:column;gap:0.65rem;margin-bottom:1.8rem;animation:fromLeft 0.7s 0.4s ease both;}
@@ -338,17 +340,17 @@ nav{
   padding:0.8rem 1.6rem;border-radius:10px;cursor:pointer;text-decoration:none;transition:all 0.25s;
 }
 .hbtn-fill{
-  background:linear-gradient(135deg,#4f46e5,#0284c7);color:#fff;
-  box-shadow:0 4px 18px rgba(79,70,229,0.3);
+  background:linear-gradient(135deg,#0f2e5a,#1d4e89);color:#fff;
+  box-shadow:0 4px 18px rgba(15,46,90,0.3);
 }
-.hbtn-fill:hover{transform:translateY(-2px);box-shadow:0 8px 28px rgba(79,70,229,0.4);}
+.hbtn-fill:hover{transform:translateY(-2px);box-shadow:0 8px 28px rgba(15,46,90,0.4);}
 .hbtn-out{
-  background:rgba(255,255,255,0.85);border:2px solid #c7d2fe;
-  color:#4f46e5;backdrop-filter:blur(8px);
+  background:rgba(255,255,255,0.85);border:2px solid #e3d3ad;
+  color:#0f2e5a;backdrop-filter:blur(8px);
 }
-.hbtn-out:hover{border-color:#4f46e5;background:#eef0ff;}
+.hbtn-out:hover{border-color:#b8892f;background:#fbf5e8;}
 .hbtn-ghost{background:transparent;color:#6b6358;}
-.hbtn-ghost:hover{color:#4f46e5;}
+.hbtn-ghost:hover{color:#9a6f1f;}
 
 @keyframes fromLeft{from{opacity:0;transform:translateX(-20px)}to{opacity:1;transform:translateX(0)}}
 
@@ -506,6 +508,144 @@ footer{
   letter-spacing:0.05em;transition:all 0.4s;
 }
 
+
+/* ══ ANIMATION LAYER ══ */
+.home-net{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+.page-hero{position:relative;overflow:hidden}
+.page-hero::after{content:'';position:absolute;top:-50%;right:-10%;width:520px;height:520px;border-radius:50%;
+  background:radial-gradient(circle,var(--acc2) 0%,transparent 65%);opacity:.12;animation:orb 14s ease-in-out infinite alternate;pointer-events:none}
+.page-hero::before{content:'';position:absolute;bottom:-60%;left:30%;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle,var(--acc) 0%,transparent 65%);opacity:.08;animation:orb 18s ease-in-out infinite alternate-reverse;pointer-events:none}
+@keyframes orb{to{transform:translate(-80px,60px) scale(1.15)}}
+.page-hero-inner{position:relative;z-index:1}
+.page.active .page-hero .lbl{animation:slideIn .7s .05s both}
+.page.active .page-hero .htitle{animation:slideIn .7s .15s both}
+.page.active .page-hero .hsub,.page.active .page-hero .hero-links{animation:slideIn .7s .25s both}
+@keyframes slideIn{from{opacity:0;transform:translateX(-24px)}to{opacity:1;transform:none}}
+.htitle{position:relative;display:inline-block;margin-bottom:1.1rem!important}
+.htitle::after{content:'';position:absolute;left:0;bottom:-6px;height:3px;width:0;border-radius:3px;background:linear-gradient(90deg,var(--acc2),var(--gold2));}
+.page.active .htitle::after{animation:lineGrow .9s .5s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes lineGrow{to{width:64px}}
+
+/* scroll / page reveal */
+.rv{opacity:0}
+.rv.in{opacity:1;animation:revealUp .75s cubic-bezier(.2,.7,.2,1) backwards}
+@keyframes revealUp{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:translateY(0)}}
+
+/* timeline dots */
+.tld{transition:all .4s}
+.tli.in .tld{background:var(--acc);box-shadow:0 0 0 4px var(--acl)}
+.tli:first-child .tld{animation:dotPulse 2.4s infinite}
+@keyframes dotPulse{0%{box-shadow:0 0 0 0 rgba(184,137,47,.5)}70%{box-shadow:0 0 0 9px rgba(184,137,47,0)}100%{box-shadow:0 0 0 0 rgba(184,137,47,0)}}
+
+/* skill bars fill */
+.bar{transform-origin:left;transform:scaleX(0);transition:transform 1.4s cubic-bezier(.2,.8,.2,1)}
+.skill-card.in .bar{transform:scaleX(1)}
+
+/* gold accents */
+.pub-card::before{background:linear-gradient(var(--acc),var(--acc2))}
+.pub-doi{color:var(--acc)}
+.ach-rank{background:linear-gradient(120deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.ach-ico{transition:transform .4s}
+.ach-card:hover .ach-ico{transform:rotate(-8deg) scale(1.08)}
+.cl-ico{transition:transform .3s,background .3s}
+.clink:hover .cl-ico{transform:scale(1.1);background:var(--acc);}
+
+/* button shine */
+.hbtn-fill{position:relative;overflow:hidden}
+.hbtn-fill::after{content:'';position:absolute;top:0;left:-120%;width:60%;height:100%;
+  background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-20deg);animation:shine 4s 2s infinite}
+@keyframes shine{0%{left:-120%}30%,100%{left:160%}}
+
+/* nav underline */
+.nav-links a{position:relative}
+.nav-logo{letter-spacing:.04em}
+
+/* typing caret for tagline rotator */
+.rot{color:var(--acc2);font-weight:700}
+.rot::after{content:'';display:inline-block;width:2px;height:1em;background:var(--acc2);margin-left:3px;vertical-align:-2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .rv{opacity:1}.bar{transform:none}.htitle::after{width:64px}
+}
+
+/* odd card before banner spans full width */
+.ach-grid .ach-card:nth-child(odd):nth-last-child(2){grid-column:1/-1}
+
+
+
+/* ══ COLOUR ROLES ACROSS PAGES ══
+   gold = dates & labels · page colour = headings · bronze = institutions/orgs · slate = descriptions */
+:root{--c-gold:#b8892f;--c-bronze:#8a5a1f;--c-slate:#4b5563;}
+
+/* Home */
+.stitle{color:#0f2e5a;}
+.ssub{color:var(--c-bronze);}
+
+/* About: timeline + details */
+.tly{color:var(--c-gold);font-weight:500;}
+.tldg{color:var(--acc);}
+.tlins{color:var(--c-bronze);font-weight:500;}
+.thesis{color:var(--c-slate);font-weight:400;}
+.ikey{color:var(--c-gold);}
+.ival{color:var(--c-slate);}
+.chip{color:var(--acc);}
+
+/* Skills */
+.skill-card h3{color:var(--acc);}
+.sk-ico{filter:saturate(1.1);}
+.sk-item{color:var(--c-slate);font-weight:500;}
+.sk-item:hover{color:var(--acc);}
+.bar{background:linear-gradient(90deg,var(--acc),var(--c-gold));}
+.tc h3{color:var(--acc);}
+.tc-per{color:var(--c-gold);}
+.tc li{color:var(--c-slate);}
+.tc li::before{color:var(--c-gold);}
+
+/* Achievements */
+.ach-yr{color:var(--c-gold);font-weight:500;}
+.ach-body h3{color:#2a1a1f;}
+.ach-body p{color:var(--c-slate);}
+.ach-banner h3{color:var(--acc);}
+.ach-banner p{color:var(--c-slate);}
+.ach-banner strong{color:var(--c-bronze);}
+
+/* Contact */
+.c-intro{color:var(--acc);}
+.c-body{color:var(--c-slate);}
+.cl-lbl{color:var(--c-gold);}
+.cl-val{color:var(--acc);}
+.iblock h3{color:var(--acc);}
+.av-pill{color:var(--acc);}
+
+/* Page headers */
+.lbl{color:var(--c-gold);}
+.hsub{color:var(--c-slate);}
+.prose p{color:var(--c-slate);}
+
+/* ══ PUBLICATION COLOURS ══ */
+.pub-num{color:#b8892f;}                                   /* gold: number · journal · year */
+.pub-title{color:#13294b;font-weight:700;}                 /* deep navy: title */
+.pub-auth{color:#8a5a1f;font-style:italic;}                /* warm bronze: authors */
+.pub-auth strong{color:#6b3f0c;font-weight:700;font-style:normal;}
+.pub-venue{color:#5b6472;}                                 /* slate grey: journal details */
+.pub-venue em{color:#3f4a5a;}
+.pub-doi{display:inline-flex;align-items:center;gap:.35rem;margin-top:.35rem;padding:.28rem .7rem;border-radius:7px;
+  color:#0f6e8c;background:#e3f2f7;border:1px solid #bfe0ea;transition:all .25s;}   /* teal-blue: DOI */
+.pub-doi:hover{background:#0f6e8c;color:#fff;text-decoration:none;border-color:#0f6e8c;}
+.pub-doi::after{content:'↗';font-size:.8em;}
+
+/* ══ JUSTIFIED TEXT ══ */
+.prose p,.hbio,.hsub,.c-intro,.c-body,.ach-body p,.ach-banner p,.thesis{
+  text-align:justify;text-justify:inter-word;hyphens:auto;-webkit-hyphens:auto;
+}
+.thesis{font-size:0.8rem;font-style:italic;color:var(--mut);margin-top:0.45rem;padding:0.55rem 0.75rem;
+  background:var(--bg);border-left:2px solid var(--acc2);border-radius:0 8px 8px 0;line-height:1.55;}
+.timeline::before{background:linear-gradient(to bottom,var(--acc),var(--acc2),transparent);}
+.lbl::before{background:var(--acc2);}
+
 /* ══ RESPONSIVE ══ */
 @media(max-width:960px){
   .nav-links a{padding:0.3rem 0.55rem;font-size:0.7rem;}
@@ -551,6 +691,7 @@ footer{
 ══════════════════════════════════════════ -->
 <div id="page-home" class="page active">
   <div class="home-root">
+    <canvas id="homeNet" class="home-net" aria-hidden="true"></canvas>
 
    
     <!-- Main layout -->
@@ -567,7 +708,7 @@ footer{
           </div>
           <div class="photo-badge">
             <span class="pulse"></span>
-            Postdoctoral Fellow · IIT Kharagpur
+            Institute Postdoctoral Fellow · IIM Mumbai
           </div>
         </div>
 
@@ -575,7 +716,7 @@ footer{
           <div class="pill pi"><span class="pn">6</span><span class="pl">Published</span></div>
           <div class="pill pb"><span class="pn">5</span><span class="pl">Under Review</span></div>
           <div class="pill pp"><span class="pn">AIR&nbsp;13</span><span class="pl">CSIR-JRF</span></div>
-          <div class="pill pg"><span class="pn">Ph.D.</span><span class="pl">Awarded 2026</span></div>
+          <div class="pill pg"><span class="pn">Ph.D.</span><span class="pl">IIT Kharagpur 2026</span></div>
         </div>
 
         <div class="dtags">
@@ -591,39 +732,40 @@ footer{
       <div class="home-right">
         <div class="eyebrow">
           <span class="ebline"></span>
-          <span class="ebtext">IIT Kharagpur · Postdoctoral Fellow since June 2026</span>
+          <span class="ebtext">IIM Mumbai · Institute Postdoctoral Fellow since Nov 2026</span>
         </div>
 
         <h1 class="hname">
-          <span class="nfirst">Debojyoti Ghosh</span>
+          <span class="nfirst">Dr. Debojyoti Ghosh</span>
         </h1>
 
-        <p class="htagline">Postdoctoral Fellow · Computer Vision · Sustainability</p>
+        <p class="htagline">Institute Postdoctoral Fellow · Analytics and Data Science · IIM Mumbai</p>
+        <p class="htagline" style="font-weight:500;margin-top:-0.8rem">Working on <span class="rot" id="rot"></span></p>
 
         <p class="hbio">
           Building intelligent systems that create real-world impact — from
           <em>smart waste classification</em> to
-          <em>knowledge-graph-driven demand forecasting</em>. My research lives at
-          the intersection of deep learning, sustainability, and mathematical rigour.
+          <em>knowledge-graph-driven demand forecasting</em>. I develop robust, context-aware and
+          knowledge-driven AI architectures, combining deep learning with mathematical modelling and optimization.
         </p>
 
         <div class="specs">
           <div class="spec">
-            <div class="spec-ico" style="background:#eef0ff;color:#4f46e5;font-size:1.2rem">∇</div>
-            <div><div class="stitle">Deep Learning</div><div class="ssub">ViT · CNN · SNN · Diffusion Models</div></div>
+            <div class="spec-ico" style="background:#eaf0f7;color:#0f2e5a;font-size:1.2rem">∇</div>
+            <div><div class="stitle">Deep Learning</div><div class="ssub">Vision Transformers · Attention · Meta-Learning · Ensembles</div></div>
           </div>
           <div class="spec">
-            <div class="spec-ico" style="background:#e0f2fe;color:#0284c7">👁</div>
+            <div class="spec-ico" style="background:#f6ecd8;color:#8a6420">👁</div>
             <div><div class="stitle">Computer Vision</div><div class="ssub">Classification · Detection · Cross-modal Fusion</div></div>
           </div>
           <div class="spec">
-            <div class="spec-ico" style="background:#d1fae5;color:#059669">⬡</div>
-            <div><div class="stitle">Knowledge Graphs</div><div class="ssub">GNN · Semantic Augmentation · RAG</div></div>
+            <div class="spec-ico" style="background:#eaf0f7;color:#0f2e5a">⬡</div>
+            <div><div class="stitle">Knowledge Graphs</div><div class="ssub">Semantic Augmentation · Knowledge-Enhanced AI · Forecasting</div></div>
           </div>
         </div>
 
         <div class="hloc">
-          <span>📍 IIT Kharagpur, West Bengal, India</span>
+          <span>📍 IIM Mumbai, Powai, Mumbai, India</span>
           <span class="lsep">·</span>
           <span>✉ debojyoti07.dg@gmail.com</span>
         </div>
@@ -656,11 +798,11 @@ footer{
     <div class="about-grid">
       <div>
         <div class="prose">
-          <p>My research journey has been driven by a desire to use <strong>Artificial Intelligence to create meaningful real-world impact</strong>. I completed my Ph.D. at IIT Kharagpur in May 2026 and now continue there as a <strong>Postdoctoral Fellow</strong>, working at the intersection of AI, Computer Vision, and Sustainability.</p>
-          <p>A major part of my work focuses on <strong>intelligent waste classification</strong>, where I develop models that can accurately recognise waste to support efficient recycling and cleaner urban environments. The potential of AI to contribute to environmental sustainability continues to inspire my work.</p>
-          <p>With an academic background in mathematics and computer science, I enjoy connecting theoretical ideas with practical applications across <strong>waste management, supply chain optimisation, and demand forecasting</strong>.</p>
-          <p>I have published research in reputed journals and explored innovative models that combine deep learning with human insight. My teaching experience at IIT Kharagpur and NPTEL has strengthened my mentorship and collaboration skills.</p>
-          <p>As a postdoctoral researcher, I aspire to push the boundaries of AI to create technologies that are not only intelligent but also <strong>responsible, sustainable, and socially beneficial</strong>.</p>
+          <p>I am an <strong>Institute Postdoctoral Fellow in Analytics and Data Science at the Indian Institute of Management Mumbai</strong>. Previously, I was an Institute Postdoctoral Fellow in the Department of Mathematics at IIT Kharagpur, where I also completed my <strong>Ph.D. in Mathematics</strong> (May 2026), specialising in AI, Machine Learning, Deep Learning, Computer Vision, Knowledge-Enhanced AI, Intelligent Forecasting, and Mathematical Optimization.</p>
+          <p>A major part of my work focuses on <strong>intelligent waste classification</strong>, where I develop deep learning frameworks incorporating semantic knowledge, attention mechanisms, Vision Transformers, cross-modal fusion, meta-learning, and knowledge graphs to support efficient recycling and sustainable waste management.</p>
+          <p>With an academic background in mathematics and computer science, I enjoy connecting theoretical ideas with practical applications across <strong>demand forecasting, supply chain optimization, inventory modelling, sustainable operations, and carbon-aware decision-making</strong>.</p>
+          <p>I have published as first and corresponding author in <strong>Information Fusion, Applied Soft Computing, Information Sciences, and Computers and Electrical Engineering</strong>, with additional contributions in Journal of Industrial and Management Optimization and Sādhanā. My teaching experience at IIT Kharagpur and NPTEL has strengthened my mentorship and collaboration skills.</p>
+          <p>My broader goal is to develop AI systems that are accurate, explainable, reliable, and practically deployable — <strong>advancing AI-driven solutions for sustainable and industrial applications</strong>.</p>
         </div>
         <div style="margin-top:2rem">
           <div class="lbl" style="margin-bottom:0.8rem">Research Interests</div>
@@ -669,30 +811,38 @@ footer{
             <span class="chip">Deep Learning</span>
             <span class="chip">Computer Vision</span>
             <span class="chip">Knowledge Graphs</span>
-            <span class="chip">Supply Chain Optimisation</span>
+            <span class="chip">Knowledge-Enhanced AI</span>
+            <span class="chip">Intelligent Forecasting</span>
             <span class="chip">Demand Forecasting</span>
+            <span class="chip">Supply Chain Optimization</span>
             <span class="chip">Inventory Modelling</span>
-            <span class="chip">Waste Management AI</span>
+            <span class="chip">Sustainable AI</span>
           </div>
         </div>
       </div>
       <div>
         <div class="card" style="margin-bottom:1.5rem">
+          <div class="lbl" style="margin-bottom:1.2rem">Professional Experience</div>
+          <div class="timeline">
+            <div class="tli"><div class="tld"></div><div class="tly">Nov 2026 – Present</div><div class="tldg">Institute Postdoctoral Fellow</div><div class="tlins">Analytics and Data Science, Indian Institute of Management Mumbai</div></div>
+            <div class="tli" style="padding-bottom:0"><div class="tld"></div><div class="tly">Jun 2026 – Nov 2026</div><div class="tldg">Institute Postdoctoral Fellow</div><div class="tlins">Department of Mathematics, Indian Institute of Technology Kharagpur</div></div>
+          </div>
+        </div>
+        <div class="card" style="margin-bottom:1.5rem">
           <div class="lbl" style="margin-bottom:1.2rem">Education</div>
           <div class="timeline">
-            <div class="tli"><div class="tld"></div><div class="tly">June 2026 – Present</div><div class="tldg">Postdoctoral Fellow</div><div class="tlins">IIT Kharagpur</div></div>
-            <div class="tli"><div class="tld"></div><div class="tly">May 2026</div><div class="tldg">Ph.D. (Awarded)</div><div class="tlins">IIT Kharagpur</div></div>
-            <div class="tli"><div class="tld"></div><div class="tly">2020</div><div class="tldg">M.Tech. — CS &amp; Data Processing</div><div class="tlins">IIT Kharagpur</div></div>
-            <div class="tli"><div class="tld"></div><div class="tly">2017</div><div class="tldg">M.Sc. — Applied Mathematics</div><div class="tlins">Vidyasagar University</div></div>
-            <div class="tli" style="padding-bottom:0"><div class="tld"></div><div class="tly">2015</div><div class="tldg">B.Sc. — Mathematics</div><div class="tlins">Vidyasagar University</div></div>
+            <div class="tli"><div class="tld"></div><div class="tly">Sep 2020 – May 2026</div><div class="tldg">Ph.D. in Mathematics</div><div class="tlins">Indian Institute of Technology Kharagpur<div class="thesis">Thesis: “Robust and Context-Enriched Deep Learning Architectures for Waste Classification and Demand Prediction”</div></div></div>
+            <div class="tli"><div class="tld"></div><div class="tly">2018 – 2020</div><div class="tldg">M.Tech. in Computer Science and Data Processing</div><div class="tlins">Indian Institute of Technology Kharagpur</div></div>
+            <div class="tli"><div class="tld"></div><div class="tly">2015 – 2017</div><div class="tldg">M.Sc. in Mathematics</div><div class="tlins">Vidyasagar University</div></div>
+            <div class="tli" style="padding-bottom:0"><div class="tld"></div><div class="tly">2012 – 2015</div><div class="tldg">B.Sc. in Mathematics</div><div class="tlins">Vidyasagar University</div></div>
           </div>
         </div>
         <div class="card">
           <div class="lbl" style="margin-bottom:1rem">Personal Details</div>
           <div class="info-pair"><span class="ikey">Date of Birth</span><span class="ival">1 April 1995</span></div>
           <div class="info-pair"><span class="ikey">Nationality</span><span class="ival">Indian</span></div>
-          <div class="info-pair"><span class="ikey">Location</span><span class="ival">Kharagpur, West Bengal</span></div>
-          <div class="info-pair"><span class="ikey">Status</span><span class="ival">Postdoctoral Fellow</span></div>
+          <div class="info-pair"><span class="ikey">Location</span><span class="ival">Powai, Mumbai, Maharashtra</span></div>
+          <div class="info-pair"><span class="ikey">Status</span><span class="ival">Institute Postdoctoral Fellow, IIM Mumbai</span></div>
           <div class="info-pair"><span class="ikey">Email</span><span class="ival">debojyoti07.dg@gmail.com</span></div>
         </div>
       </div>
@@ -712,7 +862,8 @@ footer{
       <div class="lbl">Academic Output</div>
       <h2 class="htitle">Research &amp; Publications</h2>
       <p class="hsub">
-        6 Published Papers · 5 Under Review · 1 International Conference Presentation
+        6 Published Papers · 5 Under Review · 1 International Conference Presentation<br>
+        First author on all six published articles, corresponding author on four
       </p>
 
       <div class="hero-links">
@@ -730,7 +881,7 @@ footer{
         <a class="clink small"
            href="https://orcid.org/0000-0003-4211-7090"
            target="_blank" rel="noopener noreferrer">
-          <div class="cl-ico" style="background:#e6f7ed;color:#16a34a;">iD</div>
+          <div class="cl-ico" style="background:#f6ecd8;color:#8a6420;font-weight:700">iD</div>
           <div>
             <span class="cl-lbl">ORCID</span>
             <span class="cl-val">Research Profile</span>
@@ -764,24 +915,14 @@ footer{
 
     <!-- PUBLISHED PAPERS -->
     <div class="pub-sec active" id="tab-published">
+      <div class="pub-venue" style="margin-bottom:0">* Corresponding author</div>
 
       <div class="pub-card">
-        <div class="pub-num">01 · Computers and Electrical Engineering · 2026</div>
-        <div class="pub-title">
-          DiffSOMNet: A Deep Model with Differentiable Soft Self-Organizing Maps and Temporal Rate-Coded Integration for Waste Classification
-        </div>
-        <div class="pub-auth">D. Ghosh and A. Goswami</div>
-        <div class="pub-venue">
-          Computers and Electrical Engineering, 2026
-        </div>
-      </div>
-
-      <div class="pub-card">
-        <div class="pub-num">02 · Information Fusion · 2026</div>
+        <div class="pub-num">01 · Information Fusion · 2026</div>
         <div class="pub-title">
           Knowledge Graph-Augmented Stacking for Accurate Bike-Sharing Demand Forecasting: The RideGraph Framework
         </div>
-        <div class="pub-auth">D. Ghosh, R. Mitra, and A. Goswami</div>
+        <div class="pub-auth"><strong>Debojyoti Ghosh*</strong>, Rony Mitra, and Adrijit Goswami</div>
         <div class="pub-venue">
           Information Fusion, vol. 132, article 104216, 2026
         </div>
@@ -791,13 +932,12 @@ footer{
           DOI: 10.1016/j.inffus.2026.104216
         </a>
       </div>
-
       <div class="pub-card">
-        <div class="pub-num">03 · Applied Soft Computing · 2026</div>
+        <div class="pub-num">02 · Applied Soft Computing · 2026</div>
         <div class="pub-title">
           Semantic-augmented Vision Transformer with Cross-modal Fusion for Waste Classification
         </div>
-        <div class="pub-auth">D. Ghosh and A. Goswami</div>
+        <div class="pub-auth"><strong>Debojyoti Ghosh*</strong> and Adrijit Goswami</div>
         <div class="pub-venue">
           Applied Soft Computing, vol. 190, article 114602, 2026
         </div>
@@ -807,13 +947,27 @@ footer{
           DOI: 10.1016/j.asoc.2026.114602
         </a>
       </div>
-
+      <div class="pub-card">
+        <div class="pub-num">03 · Computers and Electrical Engineering · 2026</div>
+        <div class="pub-title">
+          DiffSOMNet: A Deep Model with Differentiable Soft Self-Organizing Maps and Temporal Rate-Coded Integration for Waste Classification
+        </div>
+        <div class="pub-auth"><strong>Debojyoti Ghosh*</strong> and Adrijit Goswami</div>
+        <div class="pub-venue">
+          Computers and Electrical Engineering, vol. 141, p. 111660, 2026
+        </div>
+        <a class="pub-doi"
+           href="https://doi.org/10.1016/j.compeleceng.2026.111660"
+           target="_blank" rel="noopener noreferrer">
+          DOI: 10.1016/j.compeleceng.2026.111660
+        </a>
+      </div>
       <div class="pub-card">
         <div class="pub-num">04 · Information Sciences · 2025</div>
         <div class="pub-title">
           Enhanced Deep Learning Framework for Efficient Garbage Classification in Smart Waste Management Systems
         </div>
-        <div class="pub-auth">D. Ghosh and A. Goswami</div>
+        <div class="pub-auth"><strong>Debojyoti Ghosh*</strong> and Adrijit Goswami</div>
         <div class="pub-venue">
           Information Sciences, vol. 719, article 122462, 2025
         </div>
@@ -823,15 +977,14 @@ footer{
           DOI: 10.1016/j.ins.2025.122462
         </a>
       </div>
-
       <div class="pub-card">
-        <div class="pub-num">05 · Journal of Industrial &amp; Management Optimization · 2025</div>
+        <div class="pub-num">05 · Journal of Industrial &amp; Management Optimization · 2024</div>
         <div class="pub-title">
-          Integrating Imperfect Production, Screening Errors, Item Deterioration, Rising Transportation Costs, and Carbon Emissions for Sustainable Optimisation
+          Integrating Imperfect Production, Screening Errors, Item Deterioration, Rising Transportation Costs, and Carbon Emissions for Sustainable Optimization
         </div>
-        <div class="pub-auth">D. Ghosh, C. Rout, and A. Goswami</div>
+        <div class="pub-auth"><strong>Debojyoti Ghosh</strong>, Chayanika Rout, and Adrijit Goswami*</div>
         <div class="pub-venue">
-          Journal of Industrial &amp; Management Optimization, vol. 21, no. 3, pp. 2052–2073, 2025
+          Journal of Industrial &amp; Management Optimization, vol. 21, no. 3, pp. 2052–2073, 2024
         </div>
         <a class="pub-doi"
            href="https://doi.org/10.3934/jimo.2024162"
@@ -839,15 +992,14 @@ footer{
           DOI: 10.3934/jimo.2024162
         </a>
       </div>
-
       <div class="pub-card">
-        <div class="pub-num">06 · Sādhana · 2024</div>
+        <div class="pub-num">06 · Sādhanā · 2024</div>
         <div class="pub-title">
           A Model of an Integrated Supply Chain with Imperfect Production, Product Deterioration, and Quality Inspection Errors
         </div>
-        <div class="pub-auth">D. Ghosh, C. Rout, and A. Goswami</div>
+        <div class="pub-auth"><strong>Debojyoti Ghosh</strong>, Chayanika Rout, and Adrijit Goswami*</div>
         <div class="pub-venue">
-          Sādhana, vol. 49, no. 2, p. 187, 2024
+          Sādhanā, vol. 49, no. 2, p. 187, 2024
         </div>
         <a class="pub-doi"
            href="https://doi.org/10.1007/s12046-024-02502-2"
@@ -863,42 +1015,38 @@ footer{
 
       <div class="pub-card">
         <div class="pub-title">
-          EvoMoE: Evolutionary Mixture-of-Experts with Dual-Backbone Fusion for Waste Image Classification
-        </div>
-        <div class="pub-auth">D. Ghosh</div>
-       
-      </div>
-
-      <div class="pub-card">
-        <div class="pub-title">
-          QCARENet: Quantum QKV Attention with CSMA for Distributed Non-IID Visual Recognition
-        </div>
-        <div class="pub-auth">D. Ghosh and A. Goswami</div>
-        
-      </div>
-
-      <div class="pub-card">
-        <div class="pub-title">
           Context Aware Convolutional Neural Network Transformer Fusion with Gated Attention for Automated Waste Classification
         </div>
-        <div class="pub-auth">D. Ghosh and A. Goswami</div>
-        
+        <div class="pub-auth"><strong>Debojyoti Ghosh*</strong> and Adrijit Goswami</div>
+        <div class="pub-venue">Revised version submitted to <em>Scientific Reports</em></div>
       </div>
-
       <div class="pub-card">
         <div class="pub-title">
           Attention-Driven Garbage Classification for Waste Management using ResNet152 and Meta-Learning with Human-AI Collaboration
         </div>
-        <div class="pub-auth">D. Ghosh, R. Mitra, and A. Goswami</div>
-      
+        <div class="pub-auth"><strong>Debojyoti Ghosh*</strong>, Rony Mitra, and Adrijit Goswami</div>
+        <div class="pub-venue">Revised version submitted to <em>Sādhanā</em></div>
       </div>
-
+      <div class="pub-card">
+        <div class="pub-title">
+          EvoMoE: Evolutionary Mixture-of-Experts with Dual-Backbone Fusion for Waste Image Classification
+        </div>
+        <div class="pub-auth"><strong>Debojyoti Ghosh*</strong></div>
+        <div class="pub-venue">Under review at <em>Applied Soft Computing</em></div>
+      </div>
+      <div class="pub-card">
+        <div class="pub-title">
+          QCARENet: Quantum QKV Attention with CSMA for Distributed Non-IID Visual Recognition
+        </div>
+        <div class="pub-auth"><strong>Debojyoti Ghosh*</strong> and Adrijit Goswami</div>
+        <div class="pub-venue">Under review at <em>IEEE Transactions on Quantum Engineering</em></div>
+      </div>
       <div class="pub-card">
         <div class="pub-title">
           Adaptive Modular Retrieval-Augmented Framework for Cross-Domain Image Classification
         </div>
-        <div class="pub-auth">D. Ghosh, S. K. Ghosh, and A. Goswami</div>
-      
+        <div class="pub-auth"><strong>Debojyoti Ghosh*</strong>, Soumya Kanti Ghosh, and Adrijit Goswami</div>
+        <div class="pub-venue">Submitted to <em>Image and Vision Computing</em></div>
       </div>
 
     </div>
@@ -916,7 +1064,7 @@ footer{
         </div>
 
         <div class="pub-auth">
-          D. Ghosh, C. Rout, and A. Goswami
+          <strong>Debojyoti Ghosh</strong>, Chayanika Rout, and Adrijit Goswami
         </div>
 
         <span class="pub-badge">
@@ -937,7 +1085,7 @@ footer{
     <div class="page-hero-inner">
       <div class="lbl">Capabilities</div>
       <h2 class="htitle">Skills &amp; Teaching</h2>
-      <p class="hsub">Technical expertise, research skills, and years of hands-on teaching at IIT Kharagpur and NPTEL.</p>
+      <p class="hsub">Technical expertise, research skills, and teaching experience at IIT Kharagpur and NPTEL.</p>
     </div>
   </div>
   <div class="wrap">
@@ -955,7 +1103,9 @@ footer{
         <h3>Frameworks &amp; Tools</h3>
         <div class="sk-item">PyTorch <div class="bw"><div class="bar" style="width:90%"></div></div></div>
         <div class="sk-item">Scikit-learn <div class="bw"><div class="bar" style="width:85%"></div></div></div>
-        <div class="sk-item">LaTeX <div class="bw"><div class="bar" style="width:88%"></div></div></div>
+        <div class="sk-item">LaTeX / Overleaf <div class="bw"><div class="bar" style="width:88%"></div></div></div>
+        <div class="sk-item">Git / GitHub <div class="bw"><div class="bar" style="width:80%"></div></div></div>
+        <div class="sk-item">Jupyter Notebook <div class="bw"><div class="bar" style="width:90%"></div></div></div>
       </div>
       <div class="skill-card">
         <span class="sk-ico">🧠</span>
@@ -970,11 +1120,13 @@ footer{
 <div class="teach-grid" style="grid-template-columns:repeat(2, 1fr);">
 
   <div class="tc">
-    <h3>Teaching — Postdoctoral Fellow, IIT Kharagpur</h3>
-    <div class="tc-per">Postdoctoral Period · 2026–Present</div>
+    <h3>Institute Postdoctoral Fellow — IIT Kharagpur</h3>
+    <div class="tc-per">Department of Mathematics · Jun 2026 – Nov 2026</div>
     <ul>
-      <li>Advanced Machine Learning and Laboratory</li>
-      <li>Computer Organization and Architecture and Laboratory</li>
+      <li>Advanced Machine Learning</li>
+      <li>Advanced Machine Learning Laboratory</li>
+      <li>Computer Organization and Architecture</li>
+      <li>Computer Organization and Architecture Laboratory</li>
     </ul>
   </div>
 
@@ -999,7 +1151,7 @@ footer{
 
   <div class="tc">
     <h3>Teaching Assistant — NPTEL</h3>
-    <div class="tc-per">2023 and 2025</div>
+    <div class="tc-per">National Programme on Technology Enhanced Learning · 2023, 2025</div>
     <ul>
       <li>Constrained and Unconstrained Optimization</li>
     </ul>
@@ -1035,7 +1187,7 @@ footer{
     <div class="page-hero-inner">
       <div class="lbl">Honours &amp; Recognition</div>
       <h2 class="htitle">Achievements</h2>
-      <p class="hsub">National-level competitive exam ranks, JRF fellowships, and international conference presentations.</p>
+      <p class="hsub">Doctorate, national-level competitive exam ranks with JRF fellowships, and international conference presentations.</p>
     </div>
   </div>
   <div class="wrap">
@@ -1045,8 +1197,8 @@ footer{
         <div class="ach-body">
           <span class="ach-yr">May 2026</span>
           <div class="ach-rank" style="font-size:1.5rem">Ph.D.</div>
-          <h3>Doctorate Awarded — IIT Kharagpur</h3>
-          <p>Successfully completed and defended the Ph.D. at IIT Kharagpur, with research spanning AI, Computer Vision, and Sustainability — now continuing as a Postdoctoral Fellow at the same institute.</p>
+          <h3>Ph.D. in Mathematics — IIT Kharagpur</h3>
+          <p>Thesis: “Robust and Context-Enriched Deep Learning Architectures for Waste Classification and Demand Prediction”.</p>
         </div>
       </div>
       <div class="ach-card">
@@ -1080,7 +1232,7 @@ footer{
         <div class="ab-ico">🌍</div>
         <div>
           <h3>International Conference — JMM 2025, Seattle USA</h3>
-          <p>Presented research at the <strong>Joint Mathematics Meetings (JMM) 2025</strong> in Seattle, USA — one of the world's largest mathematics conferences. Paper co-authored with C. Rout and A. Goswami on integrated supply chain models for deteriorating inventory incorporating production imperfections and quality inspection errors.</p>
+          <p>Presented research at the <strong>Joint Mathematics Meetings (JMM) 2025</strong> in Seattle, USA — one of the world's largest mathematics conferences. Paper co-authored with Chayanika Rout and Adrijit Goswami on integrated supply chain models for deteriorating inventory incorporating production imperfections and quality inspection errors.</p>
         </div>
       </div>
     </div>
@@ -1095,7 +1247,7 @@ footer{
     <div class="page-hero-inner">
       <div class="lbl">Reach Out</div>
       <h2 class="htitle">Get in Touch</h2>
-      <p class="hsub">Open to research collaborations, academic partnerships, postdoctoral positions, and opportunities beyond the postdoc.</p>
+      <p class="hsub">Open to research collaborations, academic partnerships, and academic and industry opportunities.</p>
     </div>
   </div>
   <div class="wrap">
@@ -1126,18 +1278,18 @@ footer{
       <div>
         <div class="iblock" style="margin-bottom:1.2rem">
           <h3>Location &amp; Details</h3>
-          <div class="info-pair"><span class="ikey">Institution</span><span class="ival">IIT Kharagpur</span></div>
-          <div class="info-pair"><span class="ikey">Address</span><span class="ival">Kharagpur, WB 721302</span></div>
+          <div class="info-pair"><span class="ikey">Institution</span><span class="ival">Indian Institute of Management Mumbai</span></div>
+          <div class="info-pair"><span class="ikey">Address</span><span class="ival">Powai, Mumbai, Maharashtra 400087</span></div>
           <div class="info-pair"><span class="ikey">Country</span><span class="ival">India</span></div>
-          <div class="info-pair"><span class="ikey">Status</span><span class="ival">Postdoctoral Fellow</span></div>
-          <div class="info-pair"><span class="ikey">Open To</span><span class="ival">Postdoc Positions · Research Collaborations · Academia · Industry</span></div>
+          <div class="info-pair"><span class="ikey">Status</span><span class="ival">Institute Postdoctoral Fellow, Analytics and Data Science</span></div>
+          <div class="info-pair"><span class="ikey">Open To</span><span class="ival">Research Collaborations · Academia · Industry</span></div>
         </div>
         <div class="iblock" style="background:var(--acl)">
           <h3>Quick Stats</h3>
-          <div class="info-pair"><span class="ikey">Publications</span><span class="ival" style="color:var(--acc);font-weight:700">5 published · 5 under review</span></div>
+          <div class="info-pair"><span class="ikey">Publications</span><span class="ival" style="color:var(--acc);font-weight:700">6 published · 5 under review</span></div>
           <div class="info-pair"><span class="ikey">Best Rank</span><span class="ival" style="color:var(--acc);font-weight:700">AIR 13 (CSIR-JRF)</span></div>
           <div class="info-pair"><span class="ikey">Conference</span><span class="ival" style="color:var(--acc);font-weight:700">JMM 2025, Seattle USA</span></div>
-          <div class="info-pair"><span class="ikey">Teaching</span><span class="ival" style="color:var(--acc);font-weight:700">IIT KGP + NPTEL · 6+ yrs</span></div>
+          <div class="info-pair"><span class="ikey">Teaching</span><span class="ival" style="color:var(--acc);font-weight:700">IIT Kharagpur + NPTEL</span></div>
         </div>
       </div>
     </div>
@@ -1145,7 +1297,7 @@ footer{
 </div>
 
 <footer>
-  © 2026 Debojyoti Ghosh &nbsp;·&nbsp; IIT Kharagpur &nbsp;·&nbsp; Postdoctoral Fellow
+  © 2026 Dr. Debojyoti Ghosh &nbsp;·&nbsp; IIM Mumbai &nbsp;·&nbsp; Institute Postdoctoral Fellow
 </footer>
  
 <script>
@@ -1165,6 +1317,83 @@ function switchTab(id, el) {
   document.getElementById('tab-' + id).classList.add('active');
 }
 document.body.setAttribute('data-page', 'home');
+
+/* ══ ANIMATIONS ══ */
+(function(){
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const sel = '.card,.pub-card,.skill-card,.tc,.ach-card,.ach-banner,.clink:not(.small),.iblock,.spec,.pill,.tli,.chip,.lbl:not(.page-hero .lbl)';
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+  }), {threshold: .12});
+  function prime(page){
+    const els = [...page.querySelectorAll(sel)];
+    els.forEach((el, i) => {
+      el.classList.add('rv'); el.classList.remove('in');
+      el.style.animationDelay = Math.min(i % 8, 7) * 0.07 + 's';
+      io.observe(el);
+    });
+    page.querySelectorAll('[data-count]').forEach(countUp);
+  }
+  function countUp(el){
+    const end = parseFloat(el.dataset.count), pre = el.dataset.pre || '';
+    if (reduce){ el.textContent = pre + end; return; }
+    const t0 = performance.now();
+    (function step(t){ const p = Math.min((t - t0) / 1300, 1); el.textContent = pre + Math.round(end * (1 - Math.pow(1 - p, 3)));
+      if (p < 1) requestAnimationFrame(step); })(t0);
+  }
+  // counters on home pills
+  document.querySelectorAll('.pill .pn').forEach(pn => {
+    const m = pn.textContent.trim().match(/^(AIR\s*)?(\d+)$/);
+    if (m){ pn.dataset.count = m[2]; pn.dataset.pre = m[1] ? 'AIR\u00A0' : ''; }
+  });
+  const orig = window.showPage;
+  window.showPage = function(id){ orig(id); prime(document.getElementById('page-' + id)); if (id === 'home') startNet(); };
+  prime(document.querySelector('.page.active'));
+
+  // rotating research focus
+  const words = ['waste classification with Vision Transformers.', 'knowledge-graph demand forecasting.', 'cross-modal and retrieval-augmented learning.', 'supply chain and inventory optimization.'];
+  const rot = document.getElementById('rot'); let w = 0, c = 0, del = false;
+  (function tick(){
+    if (!rot) return;
+    if (reduce){ rot.textContent = words[0]; return; }
+    const word = words[w]; rot.textContent = word.slice(0, c);
+    if (!del && c === word.length){ del = true; return setTimeout(tick, 1800); }
+    if (del && c === 0){ del = false; w = (w + 1) % words.length; }
+    c += del ? -1 : 1; setTimeout(tick, del ? 25 : 55);
+  })();
+
+  // subtle network background on home (behind content)
+  const cv = document.getElementById('homeNet'); if (!cv) return;
+  const ctx = cv.getContext('2d'); let W, H, pts = [], running = false, mouse = {x:-1e4, y:-1e4};
+  function size(){
+    const dpr = Math.min(devicePixelRatio || 1, 2); W = cv.offsetWidth; H = cv.offsetHeight;
+    cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    const n = Math.min(Math.floor(W * H / 16000), 90);
+    pts = Array.from({length: n}, (_, i) => ({x: Math.random() * W, y: Math.random() * H, vx: (Math.random() - .5) * .3, vy: (Math.random() - .5) * .3,
+      r: Math.random() * 1.6 + .9, c: i % 3 === 0 ? '184,137,47' : '15,46,90'}));
+  }
+  cv.parentElement.addEventListener('pointermove', e => { const b = cv.getBoundingClientRect(); mouse.x = e.clientX - b.left; mouse.y = e.clientY - b.top; });
+  cv.parentElement.addEventListener('pointerleave', () => { mouse.x = mouse.y = -1e4; });
+  function frame(){
+    if (!document.getElementById('page-home').classList.contains('active')){ running = false; return; }
+    ctx.clearRect(0, 0, W, H);
+    for (const p of pts){ p.x += p.vx; p.y += p.vy; if (p.x < 0 || p.x > W) p.vx *= -1; if (p.y < 0 || p.y > H) p.vy *= -1; }
+    for (let i = 0; i < pts.length; i++){
+      const a = pts[i];
+      for (let j = i + 1; j < pts.length; j++){
+        const b = pts[j], d = Math.hypot(a.x - b.x, a.y - b.y);
+        if (d < 120){ ctx.strokeStyle = `rgba(15,46,90,${(1 - d / 120) * .16})`; ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke(); }
+      }
+      const md = Math.hypot(a.x - mouse.x, a.y - mouse.y);
+      if (md < 160){ ctx.strokeStyle = `rgba(184,137,47,${(1 - md / 160) * .45})`; ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(mouse.x, mouse.y); ctx.stroke(); }
+      ctx.fillStyle = `rgba(${a.c},.55)`; ctx.beginPath(); ctx.arc(a.x, a.y, a.r, 0, 6.283); ctx.fill();
+    }
+    if (!reduce) requestAnimationFrame(frame);
+  }
+  function startNet(){ if (running) return; running = true; size(); frame(); }
+  addEventListener('resize', () => { if (running) size(); });
+  startNet();
+})();
 </script>
 </body>
 </html>
