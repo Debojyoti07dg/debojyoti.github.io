@@ -422,6 +422,15 @@ nav{
   background:var(--tag);color:var(--tagt);margin-top:0.5rem;transition:all 0.4s;
 }
 
+.pub-metrics{display:flex;flex-wrap:wrap;gap:0.4rem;margin:0.15rem 0 0.6rem;}
+.pm{font-family:'JetBrains Mono',monospace;font-size:0.66rem;font-weight:500;padding:0.18rem 0.6rem;border-radius:2rem;background:var(--tag);color:var(--tagt);border:1px solid var(--brd);transition:all 0.4s;}
+.pm.q1{background:var(--acc);color:#fff;border-color:var(--acc);}
+.hl-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-bottom:2.5rem;}
+.hl{background:var(--surf);border:1px solid var(--brd);border-radius:12px;padding:1.2rem 1.3rem;transition:all 0.3s;}
+.hl:hover{border-color:var(--acc);box-shadow:0 4px 16px rgba(0,0,0,0.06);}
+.hl-n{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:700;color:var(--acc);line-height:1;transition:color 0.4s;}
+.hl-l{font-size:0.76rem;color:var(--mut);margin-top:0.4rem;line-height:1.45;transition:color 0.4s;}
+
 /* ══════════════════════════════════════
    SKILLS PAGE
 ══════════════════════════════════════ */
@@ -499,6 +508,9 @@ nav{
 }
 .dg{color:#22c55e;font-size:0.6rem;}
 
+/* justified body text */
+.prose p,.c-body,.ach-banner p,.hbio{text-align:justify;}
+
 /* ══ FOOTER ══ */
 footer{
   background:var(--bg2);border-top:1px solid var(--brd);
@@ -524,6 +536,7 @@ footer{
   .ach-grid .ach-banner{grid-column:1;}
   .ach-banner{flex-direction:column;}
   .skills-grid{grid-template-columns:1fr;}
+  .hl-grid{grid-template-columns:1fr 1fr;}
   .specs{gap:0.5rem;}
   .hbtns{flex-direction:column;}
 }
@@ -574,9 +587,11 @@ footer{
 
         <div class="pills">
           <div class="pill pi"><span class="pn">6</span><span class="pl">Published</span></div>
-          <div class="pill pb"><span class="pn">5</span><span class="pl">Under Review</span></div>
-          <div class="pill pp"><span class="pn">AIR&nbsp;13</span><span class="pl">CSIR-JRF</span></div>
-          <div class="pill pg"><span class="pn">Ph.D.</span><span class="pl">Awarded 2026</span></div>
+          <div class="pill pb"><span class="pn">6</span><span class="pl">Under Review</span></div>
+          <div class="pill pp"><span class="pn">39.7</span><span class="pl">Cumulative IF</span></div>
+          <div class="pill pg"><span class="pn">4</span><span class="pl">WoS Q1 Papers</span></div>
+          <div class="pill pi"><span class="pn">AIR&nbsp;13</span><span class="pl">CSIR-JRF</span></div>
+          <div class="pill pb"><span class="pn">Ph.D.</span><span class="pl">Awarded 2026</span></div>
         </div>
 
         <div class="dtags">
@@ -660,7 +675,7 @@ footer{
           <p>I am an <strong>Institute Postdoctoral Fellow in Analytics and Data Science at the Indian Institute of Management Mumbai</strong>. Previously, I was an Institute Postdoctoral Fellow in the Department of Mathematics at IIT Kharagpur, where I also completed my <strong>Ph.D. in Mathematics</strong> (May 2026), specialising in AI, Machine Learning, Deep Learning, Computer Vision, Knowledge-Enhanced AI, Intelligent Forecasting, and Mathematical Optimization.</p>
           <p>A major part of my work focuses on <strong>intelligent waste classification</strong>, where I develop deep learning frameworks incorporating semantic knowledge, attention mechanisms, Vision Transformers, cross-modal fusion, meta-learning, and knowledge graphs to support efficient recycling and sustainable waste management.</p>
           <p>With an academic background in mathematics and computer science, I enjoy connecting theoretical ideas with practical applications across <strong>demand forecasting, supply chain optimization, inventory modelling, sustainable operations, and carbon-aware decision-making</strong>.</p>
-          <p>I have published as first and corresponding author in <strong>Information Fusion, Applied Soft Computing, Information Sciences, and Computers and Electrical Engineering</strong>, with additional contributions in Journal of Industrial and Management Optimization and Sādhanā. My teaching experience at IIT Kharagpur and NPTEL has strengthened my mentorship and collaboration skills.</p>
+          <p>I have published as first and corresponding author in <strong>Information Fusion, Applied Soft Computing, Information Sciences, and Computers and Electrical Engineering</strong>, with additional contributions in Journal of Industrial and Management Optimization and Sādhanā. I am first author of all six published articles, which carry a cumulative Impact Factor of 39.7, with four in Web of Science Q1 journals. My teaching experience at IIT Kharagpur and NPTEL has strengthened my mentorship and collaboration skills.</p>
           <p>My broader goal is to develop AI systems that are accurate, explainable, reliable, and practically deployable — <strong>advancing AI-driven solutions for sustainable and industrial applications</strong>.</p>
         </div>
         <div style="margin-top:2rem">
@@ -721,7 +736,7 @@ footer{
       <div class="lbl">Academic Output</div>
       <h2 class="htitle">Research &amp; Publications</h2>
       <p class="hsub">
-        6 Published Papers · 5 Under Review · 1 International Conference Presentation
+        6 Published Papers · 6 Under Review · 1 International Conference Presentation
       </p>
 
       <div class="hero-links">
@@ -753,6 +768,15 @@ footer{
   <!-- PUBLICATIONS -->
   <div class="wrap">
 
+    <!-- HIGHLIGHTS -->
+    <div class="lbl" style="margin-bottom:1rem">Research Highlights</div>
+    <div class="hl-grid">
+      <div class="hl"><div class="hl-n">39.7</div><div class="hl-l">Cumulative Impact Factor across six published journal articles</div></div>
+      <div class="hl"><div class="hl-n">4</div><div class="hl-l">Articles published in Web of Science Q1 journals</div></div>
+      <div class="hl"><div class="hl-n">17.4</div><div class="hl-l">Highest Impact Factor (<em>Information Fusion</em>)</div></div>
+      <div class="hl"><div class="hl-n">6 / 6</div><div class="hl-l">First author of all published articles; corresponding author of four</div></div>
+    </div>
+
     <!-- TABS -->
     <div class="pub-tabs">
       <div class="pub-tab active"
@@ -762,7 +786,7 @@ footer{
 
       <div class="pub-tab"
            onclick="switchTab('review',this)">
-        Under Review (5)
+        Under Review (6)
       </div>
 
       <div class="pub-tab"
@@ -773,7 +797,7 @@ footer{
 
     <!-- PUBLISHED PAPERS -->
     <div class="pub-sec active" id="tab-published">
-      <div class="pub-venue" style="margin-bottom:0">* Corresponding author</div>
+      <div class="pub-venue" style="margin-bottom:0">* Corresponding author · IF = Impact Factor · WoS = Web of Science</div>
 
       <div class="pub-card">
         <div class="pub-num">01 · Information Fusion · 2026</div>
@@ -784,6 +808,7 @@ footer{
         <div class="pub-venue">
           Information Fusion, vol. 132, article 104216, 2026
         </div>
+        <div class="pub-metrics"><span class="pm">IF 17.4</span><span class="pm">CiteScore 26.7</span><span class="pm q1">WoS Q1</span><span class="pm">Scopus Q1</span></div>
         <a class="pub-doi"
            href="https://doi.org/10.1016/j.inffus.2026.104216"
            target="_blank" rel="noopener noreferrer">
@@ -800,6 +825,7 @@ footer{
         <div class="pub-venue">
           Applied Soft Computing, vol. 190, article 114602, 2026
         </div>
+        <div class="pub-metrics"><span class="pm">IF 7.8</span><span class="pm">CiteScore 13.1</span><span class="pm q1">WoS Q1</span><span class="pm">Scopus Q1</span></div>
         <a class="pub-doi"
            href="https://doi.org/10.1016/j.asoc.2026.114602"
            target="_blank" rel="noopener noreferrer">
@@ -816,6 +842,7 @@ footer{
         <div class="pub-venue">
           Computers and Electrical Engineering, vol. 141, p. 111660, 2026
         </div>
+        <div class="pub-metrics"><span class="pm">IF 5.5</span><span class="pm">CiteScore 12.2</span><span class="pm q1">WoS Q1</span><span class="pm">Scopus Q1</span></div>
         <a class="pub-doi"
            href="https://doi.org/10.1016/j.compeleceng.2026.111660"
            target="_blank" rel="noopener noreferrer">
@@ -832,6 +859,7 @@ footer{
         <div class="pub-venue">
           Information Sciences, vol. 719, article 122462, 2025
         </div>
+        <div class="pub-metrics"><span class="pm">IF 6.0</span><span class="pm">CiteScore 14.6</span><span class="pm q1">WoS Q1</span><span class="pm">Scopus Q1</span></div>
         <a class="pub-doi"
            href="https://doi.org/10.1016/j.ins.2025.122462"
            target="_blank" rel="noopener noreferrer">
@@ -848,6 +876,7 @@ footer{
         <div class="pub-venue">
           Journal of Industrial &amp; Management Optimization, vol. 21, no. 3, pp. 2052–2073, 2024
         </div>
+        <div class="pub-metrics"><span class="pm">IF 1.4</span><span class="pm">CiteScore 3.4</span><span class="pm">WoS Q2 (2024)</span><span class="pm">Scopus Q3</span></div>
         <a class="pub-doi"
            href="https://doi.org/10.3934/jimo.2024162"
            target="_blank" rel="noopener noreferrer">
@@ -864,6 +893,7 @@ footer{
         <div class="pub-venue">
           Sādhanā, vol. 49, no. 2, p. 187, 2024
         </div>
+        <div class="pub-metrics"><span class="pm">IF 1.6</span><span class="pm">CiteScore 2.9</span><span class="pm">WoS Q3</span><span class="pm">Scopus Q2</span></div>
         <a class="pub-doi"
            href="https://doi.org/10.1007/s12046-024-02502-2"
            target="_blank" rel="noopener noreferrer">
@@ -877,6 +907,7 @@ footer{
     <div class="pub-sec" id="tab-review">
 
       <div class="pub-card">
+        <div class="pub-num">R1 · Scientific Reports · Revised version submitted</div>
         <div class="pub-title">
           Context Aware Convolutional Neural Network Transformer Fusion with Gated Attention for Automated Waste Classification
         </div>
@@ -885,6 +916,7 @@ footer{
       </div>
 
       <div class="pub-card">
+        <div class="pub-num">R2 · Sādhanā · Revised version submitted</div>
         <div class="pub-title">
           Attention-Driven Garbage Classification for Waste Management using ResNet152 and Meta-Learning with Human-AI Collaboration
         </div>
@@ -893,6 +925,7 @@ footer{
       </div>
 
       <div class="pub-card">
+        <div class="pub-num">R3 · Applied Soft Computing · Under review</div>
         <div class="pub-title">
           EvoMoE: Evolutionary Mixture-of-Experts with Dual-Backbone Fusion for Waste Image Classification
         </div>
@@ -901,19 +934,30 @@ footer{
       </div>
 
       <div class="pub-card">
+        <div class="pub-num">R4 · International Journal of Forecasting · Submitted</div>
         <div class="pub-title">
-          QCARENet: Quantum QKV Attention with CSMA for Distributed Non-IID Visual Recognition
+          Feature Engineering Rather Than Model Complexity: Causal Feature Groups and Target Reformulation for Hourly Bike-Sharing Demand Forecasting
         </div>
-        <div class="pub-auth">Debojyoti Ghosh* and Adrijit Goswami</div>
-        <div class="pub-venue">Under review at <em>IEEE Transactions on Quantum Engineering</em></div>
+        <div class="pub-auth">Debojyoti Ghosh*</div>
+        <div class="pub-venue">Submitted to <em>International Journal of Forecasting</em></div>
       </div>
 
       <div class="pub-card">
+        <div class="pub-num">R5 · International Journal of Production Research · Submitted</div>
+        <div class="pub-title">
+          Learning-based Adaptive Resilience in Carbon-aware Supply Chain Network Design
+        </div>
+        <div class="pub-auth">Debojyoti Ghosh*</div>
+        <div class="pub-venue">Submitted to <em>International Journal of Production Research</em></div>
+      </div>
+
+      <div class="pub-card">
+        <div class="pub-num">R6 · Urban Climate · Submitted</div>
         <div class="pub-title">
           Adaptive Modular Retrieval-Augmented Framework for Cross-Domain Image Classification
         </div>
         <div class="pub-auth">Debojyoti Ghosh*, Soumya Kanti Ghosh, and Adrijit Goswami</div>
-        <div class="pub-venue">Submitted to <em>Image and Vision Computing</em></div>
+        <div class="pub-venue">Submitted to <em>Urban Climate</em></div>
       </div>
 
     </div>
@@ -973,6 +1017,7 @@ footer{
         <div class="sk-item">LaTeX / Overleaf <div class="bw"><div class="bar" style="width:88%"></div></div></div>
         <div class="sk-item">Git / GitHub <div class="bw"><div class="bar" style="width:80%"></div></div></div>
         <div class="sk-item">Jupyter Notebook <div class="bw"><div class="bar" style="width:90%"></div></div></div>
+        <div class="sk-item">Microsoft Office <div class="bw"><div class="bar" style="width:85%"></div></div></div>
       </div>
       <div class="skill-card">
         <span class="sk-ico">🧠</span>
@@ -982,6 +1027,23 @@ footer{
         <div class="sk-item">Mentoring <div class="bw"><div class="bar" style="width:85%"></div></div></div>
         <div class="sk-item">Lab Instruction <div class="bw"><div class="bar" style="width:88%"></div></div></div>
       </div>
+    </div>
+    <div class="lbl" style="margin-bottom:1rem">Core Areas</div>
+    <div class="chips" style="margin-bottom:3rem">
+      <span class="chip">Machine Learning</span>
+      <span class="chip">Deep Learning</span>
+      <span class="chip">Computer Vision</span>
+      <span class="chip">Data Science and Analytics</span>
+      <span class="chip">Image Classification</span>
+      <span class="chip">Vision Transformers</span>
+      <span class="chip">Attention Mechanisms</span>
+      <span class="chip">Cross-modal Fusion</span>
+      <span class="chip">Meta-Learning</span>
+      <span class="chip">Knowledge Graphs</span>
+      <span class="chip">Ensemble Learning</span>
+      <span class="chip">Demand Forecasting</span>
+      <span class="chip">Mathematical Optimization</span>
+      <span class="chip">Supply Chain and Inventory Modelling</span>
     </div>
 <div class="lbl" style="margin-bottom:1.5rem">Teaching Experience</div>
 <div class="teach-grid" style="grid-template-columns:repeat(2, 1fr);">
@@ -1054,7 +1116,7 @@ footer{
     <div class="page-hero-inner">
       <div class="lbl">Honours &amp; Recognition</div>
       <h2 class="htitle">Achievements</h2>
-      <p class="hsub">National-level competitive exam ranks, JRF fellowships, and international conference presentations.</p>
+      <p class="hsub">National-level competitive exam ranks, research fellowships, and international conference presentations.</p>
     </div>
   </div>
   <div class="wrap">
@@ -1093,6 +1155,16 @@ footer{
           <div class="ach-rank" style="font-size:1.5rem">GATE</div>
           <h3>GATE Mathematics Qualified</h3>
           <p>Qualified the Graduate Aptitude Test in Engineering (Mathematics) in both 2017 and 2018, demonstrating consistent analytical excellence.</p>
+        </div>
+      </div>
+      <div class="card" style="grid-column:1/-1">
+        <div class="lbl" style="margin-bottom:1.2rem">Fellowships</div>
+        <div class="timeline">
+            <div class="tli"><div class="tld"></div><div class="tly">Nov 2026 – Present</div><div class="tldg">Institute Postdoctoral Fellowship</div><div class="tlins">Indian Institute of Management Mumbai</div></div>
+            <div class="tli"><div class="tld"></div><div class="tly">Jun 2026 – Nov 2026</div><div class="tldg">Institute Postdoctoral Fellowship</div><div class="tlins">Indian Institute of Technology Kharagpur</div></div>
+            <div class="tli"><div class="tld"></div><div class="tly">Sep 2025 – Feb 2026</div><div class="tldg">Teaching Assistantship</div><div class="tlins">Indian Institute of Technology Kharagpur</div></div>
+            <div class="tli"><div class="tld"></div><div class="tly">Sep 2022 – Sep 2025</div><div class="tldg">Senior Research Fellowship (SRF)</div><div class="tlins">Indian Institute of Technology Kharagpur</div></div>
+            <div class="tli" style="padding-bottom:0"><div class="tld"></div><div class="tly">Sep 2020 – Sep 2022</div><div class="tldg">Junior Research Fellowship (JRF)</div><div class="tlins">Indian Institute of Technology Kharagpur</div></div>
         </div>
       </div>
       <div class="ach-banner">
@@ -1153,7 +1225,8 @@ footer{
         </div>
         <div class="iblock" style="background:var(--acl)">
           <h3>Quick Stats</h3>
-          <div class="info-pair"><span class="ikey">Publications</span><span class="ival" style="color:var(--acc);font-weight:700">6 published · 5 under review</span></div>
+          <div class="info-pair"><span class="ikey">Publications</span><span class="ival" style="color:var(--acc);font-weight:700">6 published · 6 under review</span></div>
+          <div class="info-pair"><span class="ikey">Impact</span><span class="ival" style="color:var(--acc);font-weight:700">Cumulative IF 39.7 · 4 WoS Q1</span></div>
           <div class="info-pair"><span class="ikey">Best Rank</span><span class="ival" style="color:var(--acc);font-weight:700">AIR 13 (CSIR-JRF)</span></div>
           <div class="info-pair"><span class="ikey">Conference</span><span class="ival" style="color:var(--acc);font-weight:700">JMM 2025, Seattle USA</span></div>
           <div class="info-pair"><span class="ikey">Teaching</span><span class="ival" style="color:var(--acc);font-weight:700">IIT Kharagpur + NPTEL</span></div>
