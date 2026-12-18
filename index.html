@@ -939,6 +939,16 @@ html{scrollbar-color:#b08d57 #0f1b2d;}
 .hbtn{padding:0.7rem 1.35rem !important;}
 .home-left{gap:1.2rem !important;}
 @media(max-width:960px){.home-layout{grid-template-columns:1fr !important;}}
+
+/* ═══ BALANCED HEADER WATERMARK ═══ */
+.page-hero-inner::before{
+  left:52% !important;right:auto !important;width:48% !important;text-align:center !important;
+  font-size:clamp(3rem,6vw,5.4rem) !important;
+  -webkit-text-stroke:1px rgba(226,201,146,0.12) !important;
+  -webkit-mask-image:radial-gradient(ellipse at center,#000 40%,transparent 85%);
+          mask-image:radial-gradient(ellipse at center,#000 40%,transparent 85%);
+  transform:translate(calc(var(--px,0) * -10px),calc(-50% + var(--py,0) * -6px)) !important;}
+@media(max-width:960px){.page-hero-inner::before{display:none !important;}}
 </style>
 </head>
 <body data-page="home">
